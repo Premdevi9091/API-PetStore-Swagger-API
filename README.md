@@ -12,9 +12,7 @@ The collection showcases practical API testing techniques such as **dynamic test
 
 # 📌 API Under Test
 
-Swagger PetStore API
-
-https://petstore.swagger.io/v2
+Swagger PetStore API https://petstore.swagger.io/v2
 
 Module covered:
 
@@ -143,5 +141,6 @@ Delete User
 ---
 # 👨‍💻 Author
 
-Premdevi Kumawat
-QA Engineer
+**Premdevi Kumawat**
+
+QA Automation Engineer
